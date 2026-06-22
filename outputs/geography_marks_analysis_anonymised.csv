@@ -1,0 +1,20 @@
+score,total,learner_id,percentage,performance_band,risk_level,recommendation,difference_from_class_average,z_score,percentile_rank,gap_to_80,gap_to_90
+29,30,KM-GEO-006,96.66666666666667,Outstanding,Low,Give advanced exam-level questions and leadership/peer tutoring tasks.,15.78947368421052,1.590355346680938,100.0,0.0,0.0
+28,30,KM-GEO-011,93.33333333333333,Outstanding,Low,Give advanced exam-level questions and leadership/peer tutoring tasks.,12.456140350877178,1.2546136623816277,94.73684210526315,0.0,0.0
+27,30,KM-GEO-001,90.0,Outstanding,Low,Give advanced exam-level questions and leadership/peer tutoring tasks.,9.122807017543849,0.918871978082319,81.57894736842105,0.0,0.0
+27,30,KM-GEO-015,90.0,Outstanding,Low,Give advanced exam-level questions and leadership/peer tutoring tasks.,9.122807017543849,0.918871978082319,81.57894736842105,0.0,0.0
+27,30,KM-GEO-005,90.0,Outstanding,Low,Give advanced exam-level questions and leadership/peer tutoring tasks.,9.122807017543849,0.918871978082319,81.57894736842105,0.0,0.0
+27,30,KM-GEO-008,90.0,Outstanding,Low,Give advanced exam-level questions and leadership/peer tutoring tasks.,9.122807017543849,0.918871978082319,81.57894736842105,0.0,0.0
+26,30,KM-GEO-009,86.66666666666667,Distinction,Low,Maintain distinction performance with weekly challenge questions.,5.78947368421052,0.5831302937830102,63.1578947368421,0.0,3.3333333333333286
+26,30,KM-GEO-012,86.66666666666667,Distinction,Low,Maintain distinction performance with weekly challenge questions.,5.78947368421052,0.5831302937830102,63.1578947368421,0.0,3.3333333333333286
+26,30,KM-GEO-019,86.66666666666667,Distinction,Low,Maintain distinction performance with weekly challenge questions.,5.78947368421052,0.5831302937830102,63.1578947368421,0.0,3.3333333333333286
+24,30,KM-GEO-017,80.0,Distinction,Low,Maintain distinction performance with weekly challenge questions.,-0.8771929824561511,-0.08835307481560878,50.0,0.0,10.0
+24,30,KM-GEO-010,80.0,Distinction,Low,Maintain distinction performance with weekly challenge questions.,-0.8771929824561511,-0.08835307481560878,50.0,0.0,10.0
+23,30,KM-GEO-014,76.66666666666667,Strong,Low,Push learner towards distinction using targeted corrections.,-4.21052631578948,-0.42409475911491756,42.10526315789473,3.3333333333333286,13.333333333333329
+22,30,KM-GEO-007,73.33333333333333,Strong,Low,Push learner towards distinction using targeted corrections.,-7.5438596491228225,-0.7598364434142277,31.57894736842105,6.666666666666671,16.66666666666667
+22,30,KM-GEO-004,73.33333333333333,Strong,Low,Push learner towards distinction using targeted corrections.,-7.5438596491228225,-0.7598364434142277,31.57894736842105,6.666666666666671,16.66666666666667
+22,30,KM-GEO-013,73.33333333333333,Strong,Low,Push learner towards distinction using targeted corrections.,-7.5438596491228225,-0.7598364434142277,31.57894736842105,6.666666666666671,16.66666666666667
+21,30,KM-GEO-003,70.0,Strong,Low,Push learner towards distinction using targeted corrections.,-10.877192982456151,-1.0955781277135366,18.421052631578945,10.0,20.0
+21,30,KM-GEO-018,70.0,Strong,Low,Push learner towards distinction using targeted corrections.,-10.877192982456151,-1.0955781277135366,18.421052631578945,10.0,20.0
+20,30,KM-GEO-016,66.66666666666666,Moderate,Medium,Give focused revision and monitor next test closely.,-14.210526315789494,-1.4313198120128467,10.526315789473683,13.333333333333343,23.333333333333343
+19,30,KM-GEO-002,63.33333333333333,Moderate,Medium,Give focused revision and monitor next test closely.,-17.543859649122822,-1.7670614963121556,5.263157894736842,16.66666666666667,26.66666666666667
